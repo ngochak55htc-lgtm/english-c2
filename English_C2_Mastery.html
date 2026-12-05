@@ -1,0 +1,457 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>English C2 Mastery • Proficient</title><style>
+*{box-sizing:border-box} :root{--bg:#f5f5f0;--paper:#fff;--ink:#172d31;--muted:#617377;--line:#dfe5df;--brand:#12695f;--light:#e4f2ec;--gold:#dceaa9}body{margin:0;font:15px/1.65 system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg)}button,input,select,textarea{font:inherit}button{cursor:pointer;background:var(--brand);color:white;border:0;border-radius:10px;padding:10px 16px}button:hover{filter:brightness(.93)}button.secondary{background:var(--light);color:var(--brand)}button:disabled{opacity:.5;cursor:default}a{color:var(--brand)}aside{position:fixed;inset:0 auto 0 0;width:236px;padding:26px 16px;background:#142e32;color:#f3f7f4;overflow:auto}aside h1{font-size:24px;margin:0 0 3px;letter-spacing:-1px}aside small{color:#b3c9c4}nav{display:grid;gap:5px;margin-top:30px}nav button{text-align:left;background:transparent;color:#c9d9d5;font-weight:550;padding:10px 12px}nav button.active{background:#35615c;color:#fff}main{margin-left:236px;padding:32px 4vw 60px;max-width:1500px}h1,h2,h3,p{margin-top:0}h1{font-size:34px;line-height:1.15;letter-spacing:-1.2px}h2{font-size:23px;letter-spacing:-.5px}h3{font-size:17px}small,.muted{color:var(--muted)}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:800;color:var(--brand)}.hero{background:#dcebdc;padding:32px;border-radius:24px;margin-bottom:24px}.hero h1{font-size:clamp(30px,4vw,52px);max-width:700px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:15px;margin:15px 0}.card{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:20px;margin:12px 0}.grid .card{margin:0}.stat{font-size:32px;font-weight:750;line-height:1.1}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}.pill{background:var(--light);color:var(--brand);padding:4px 9px;border-radius:20px;font-size:12px;font-weight:700}.bar{height:9px;background:#e2e8e3;border-radius:10px;overflow:hidden}.bar i{display:block;height:100%;background:var(--brand)}input:not([type=radio]):not([type=checkbox]),select,textarea{border:1px solid #becdc5;border-radius:9px;padding:10px;background:white;color:#172d31;max-width:100%}textarea{width:100%;min-height:220px;resize:vertical}input[type=text]{width:100%}label.option{display:block;border:1px solid var(--line);border-radius:9px;padding:10px;margin:7px 0;cursor:pointer}label.option:has(input:checked){background:var(--light);border-color:var(--brand)}.passage{white-space:pre-wrap;background:#f0f4ef;border-radius:12px;padding:18px;margin:12px 0;line-height:1.8}.feedback{margin-top:10px;padding:12px;border-radius:9px;background:#edf1e9}.good{color:#12695f}.bad{color:#a23e32}.flash{min-height:220px;display:grid;place-content:center;text-align:center;cursor:pointer;border:1px solid #b6cfc2;background:#eaf4ec;border-radius:20px;padding:22px;margin:16px 0}.flash strong{font-size:30px}.word{border-bottom:1px solid var(--line);padding:12px 0}.word:last-child{border-bottom:0}details{margin:10px 0}summary{cursor:pointer;font-weight:650}footer{margin-top:30px;color:var(--muted);font-size:12px}.timer{font-variant-numeric:tabular-nums;font-size:24px;font-weight:700} .notice{border-left:3px solid #a6b96c;padding:10px 14px;background:#f0f4e4}.picture{display:grid;grid-template-columns:1fr 1fr;gap:10px}.picture div{background:#edf3e9;border-radius:14px;padding:24px;text-align:center;font-size:18px} @media(max-width:760px){aside{position:static;width:auto;padding:15px}aside h1{font-size:20px}nav{display:flex;overflow:auto;margin-top:12px;gap:4px}nav button{white-space:nowrap}main{margin:0;padding:20px 15px 40px}.hero{padding:22px}h1{font-size:29px}.card{padding:15px}}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #e1b84d;outline-offset:2px}
+</style></head><body><aside><h1>Proficient<span style="color:#dceaa9">.</span></h1><small>ENGLISH C2 MASTERY</small><nav id="nav"></nav></aside><main><div id="view"></div><footer>Proficient • Tài liệu tự biên soạn, không phải sản phẩm chính thức của Cambridge. Tiến độ lưu trong trình duyệt nếu được phép.</footer></main><script>
+const raw=`Academic thinking|Tư duy học thuật
+nuanced|adj|tinh tế, nhiều sắc thái|a nuanced interpretation|A nuanced interpretation acknowledges uncertainty.
+corroborate|v|xác thực bằng chứng bổ sung|corroborate a claim|Independent records corroborate her account.
+tenable|adj|có thể bảo vệ bằng lý lẽ|a tenable position|That position is no longer tenable.
+fallacious|adj|sai về logic|fallacious reasoning|The argument rests on a fallacious assumption.
+substantiate|v|chứng minh bằng bằng chứng|substantiate an allegation|The researchers could not substantiate the allegation.
+ostensibly|adv|bề ngoài có vẻ|ostensibly neutral|The ostensibly neutral policy favours large firms.
+conflate|v|đánh đồng|conflate two concepts|Do not conflate correlation with causation.
+qualify|v|đưa ra điều kiện, giới hạn|qualify a statement|I would qualify that statement in two respects.
+Economics & finance|Kinh tế và tài chính
+austerity|n|chính sách thắt lưng buộc bụng|austerity measures|Austerity measures may dampen demand.
+liquidity|n|tính thanh khoản|liquidity constraints|Liquidity constraints forced the firm to sell assets.
+contingent|adj|phụ thuộc vào điều kiện|contingent on approval|The payment is contingent on approval.
+mitigate|v|giảm nhẹ|mitigate financial risk|Diversification can mitigate financial risk.
+prudent|adj|thận trọng|prudent expenditure|Prudent expenditure does not mean indiscriminate cuts.
+impairment|n|sự suy giảm giá trị|asset impairment|The accounts recognise an asset impairment.
+reconcile|v|đối chiếu, dung hòa|reconcile discrepancies|We need to reconcile discrepancies in the ledger.
+profligate|adj|hoang phí|profligate spending|Profligate spending undermined public confidence.
+Work & leadership|Công việc và lãnh đạo
+intransigent|adj|không chịu nhượng bộ|an intransigent stance|An intransigent stance stalled negotiations.
+placate|v|xoa dịu|placate critics|The concessions failed to placate critics.
+delegate|v|ủy quyền|delegate authority|Effective leaders delegate authority judiciously.
+stringent|adj|nghiêm ngặt|stringent requirements|The supplier must meet stringent requirements.
+perfunctory|adj|qua loa, chiếu lệ|a perfunctory review|A perfunctory review overlooked key risks.
+complacency|n|sự tự mãn|breed complacency|Repeated success can breed complacency.
+judicious|adj|sáng suốt, có cân nhắc|judicious use|Judicious use of resources is essential.
+accountability|n|trách nhiệm giải trình|ensure accountability|Transparent reporting helps ensure accountability.
+Technology|Công nghệ
+ubiquitous|adj|có mặt khắp nơi|ubiquitous technology|Digital surveillance has become ubiquitous.
+obsolescence|n|sự lỗi thời|planned obsolescence|Planned obsolescence creates unnecessary waste.
+opaque|adj|thiếu minh bạch|opaque algorithms|Opaque algorithms complicate accountability.
+proliferation|n|sự gia tăng nhanh|proliferation of devices|The proliferation of devices raises privacy concerns.
+interoperability|n|khả năng tương tác liên hệ thống|ensure interoperability|Shared standards ensure interoperability.
+exacerbate|v|làm trầm trọng thêm|exacerbate inequality|Automation may exacerbate inequality.
+preclude|v|ngăn không cho xảy ra|preclude access|High costs preclude access for some users.
+feasible|adj|khả thi|technically feasible|The proposal is technically feasible but expensive.
+Environment|Môi trường
+degradation|n|sự suy thoái|habitat degradation|Habitat degradation threatens biodiversity.
+resilience|n|khả năng chống chịu|ecological resilience|Diversity strengthens ecological resilience.
+irreversible|adj|không thể đảo ngược|irreversible damage|Delay may cause irreversible damage.
+curtail|v|cắt giảm, hạn chế|curtail emissions|New rules aim to curtail emissions.
+scarcity|n|sự khan hiếm|water scarcity|Water scarcity intensifies competition.
+encroach|v|lấn chiếm|encroach on habitats|Urban developments encroach on habitats.
+remediate|v|khắc phục ô nhiễm|remediate contaminated land|The company must remediate contaminated land.
+trade-off|n|sự đánh đổi|a difficult trade-off|The policy entails a difficult trade-off.
+Society & ethics|Xã hội và đạo đức
+entrenched|adj|ăn sâu, khó thay đổi|entrenched inequality|Entrenched inequality cannot be resolved overnight.
+disenfranchise|v|tước quyền, gạt ra bên lề|disenfranchise voters|The rules may disenfranchise vulnerable voters.
+equitable|adj|công bằng|equitable access|Equitable access requires more than formal equality.
+impunity|n|sự không bị trừng phạt|act with impunity|Officials should not act with impunity.
+coercion|n|sự cưỡng ép|free from coercion|Consent must be free from coercion.
+reconcile|v|dung hòa|reconcile competing interests|Policymakers must reconcile competing interests.
+polarise|v|phân cực|polarise public opinion|The debate may polarise public opinion.
+perpetuate|v|duy trì điều tiêu cực|perpetuate stereotypes|Careless reporting can perpetuate stereotypes.
+Education|Giáo dục
+pedagogy|n|phương pháp giáo dục|effective pedagogy|Effective pedagogy encourages critical thinking.
+rote|adj|máy móc, học thuộc|rote learning|Rote learning alone rarely develops insight.
+attainment|n|thành tích đạt được|educational attainment|Income can influence educational attainment.
+scaffold|v|hỗ trợ theo từng bước|scaffold learning|Teachers scaffold learning before withdrawing support.
+inquisitive|adj|ham tìm hiểu|an inquisitive mind|An inquisitive mind challenges conventional wisdom.
+autonomy|n|tính tự chủ|learner autonomy|Feedback can foster learner autonomy.
+rigorous|adj|chặt chẽ, nghiêm túc|rigorous assessment|Rigorous assessment tests understanding.
+detrimental|adj|có hại|detrimental to learning|Excessive pressure can be detrimental to learning.
+Culture & arts|Văn hóa và nghệ thuật
+evocative|adj|gợi cảm xúc, ký ức|evocative imagery|The poem uses evocative imagery.
+poignant|adj|gây xúc động sâu sắc|a poignant portrayal|The film offers a poignant portrayal of loss.
+subversive|adj|thách thức trật tự hiện hành|subversive humour|Subversive humour questions established norms.
+vernacular|n|ngôn ngữ bản địa, đời thường|local vernacular|The novel draws on the local vernacular.
+allusion|n|sự ám chỉ|a literary allusion|The title contains a literary allusion.
+aesthetic|adj|thuộc thẩm mỹ|aesthetic considerations|Aesthetic considerations shaped the design.
+ephemeral|adj|phù du, ngắn ngủi|ephemeral beauty|The installation celebrates ephemeral beauty.
+canon|n|tập hợp tác phẩm kinh điển|literary canon|The literary canon is continually contested.
+Health & psychology|Sức khỏe và tâm lý
+ambivalence|n|cảm xúc trái chiều|feel ambivalence|She felt ambivalence about the promotion.
+ubiquity|n|sự hiện diện khắp nơi|the ubiquity of stress|The ubiquity of stress makes prevention important.
+ruminate|v|suy đi nghĩ lại|ruminate on failure|He tends to ruminate on failure.
+relapse|n|sự tái phát|prevent relapse|Ongoing support can help prevent relapse.
+predisposition|n|khuynh hướng sẵn có|genetic predisposition|A genetic predisposition is not a certainty.
+attenuate|v|làm suy giảm|attenuate symptoms|The intervention may attenuate symptoms.
+holistic|adj|toàn diện|a holistic approach|A holistic approach considers social factors.
+maladaptive|adj|thích nghi không hiệu quả|maladaptive behaviour|Avoidance may become maladaptive behaviour.
+Media & communication|Truyền thông
+sensationalise|v|giật gân hóa|sensationalise events|Some outlets sensationalise minor events.
+innuendo|n|lời ám chỉ bóng gió|innuendo and speculation|The report relied on innuendo and speculation.
+misconstrue|v|hiểu sai|misconstrue remarks|Readers may misconstrue ironic remarks.
+rebuttal|n|lời phản bác|a detailed rebuttal|She published a detailed rebuttal.
+credulous|adj|cả tin|a credulous audience|A credulous audience may overlook weak evidence.
+disseminate|v|phổ biến|disseminate findings|The journal disseminates findings widely.
+partisan|adj|thiên vị phe phái|partisan reporting|Partisan reporting can erode trust.
+equivocal|adj|mơ hồ, không dứt khoát|an equivocal response|The spokesperson gave an equivocal response.
+Law & governance|Luật và quản trị
+jurisdiction|n|thẩm quyền|within its jurisdiction|The matter falls within its jurisdiction.
+redress|n|sự khắc phục, bồi thường|seek redress|Consumers may seek redress through the courts.
+statutory|adj|theo luật định|statutory obligations|Employers must fulfil statutory obligations.
+precedent|n|tiền lệ|set a precedent|The ruling could set a precedent.
+arbitrary|adj|tùy tiện|arbitrary decisions|Arbitrary decisions undermine confidence.
+exonerate|v|minh oan|exonerate a defendant|New evidence may exonerate the defendant.
+proportionality|n|tính tương xứng|the principle of proportionality|The principle of proportionality limits penalties.
+scrutiny|n|sự xem xét kỹ lưỡng|withstand scrutiny|The proposal must withstand scrutiny.
+Globalisation|Toàn cầu hóa
+asymmetry|n|sự bất cân xứng|power asymmetry|Power asymmetry shapes negotiations.
+reciprocity|n|sự có đi có lại|mutual reciprocity|The agreement relies on reciprocity.
+interdependence|n|sự phụ thuộc lẫn nhau|economic interdependence|Economic interdependence complicates unilateral action.
+protectionism|n|chủ nghĩa bảo hộ|trade protectionism|Trade protectionism may raise consumer prices.
+diaspora|n|cộng đồng kiều dân|a global diaspora|A global diaspora sustains cultural ties.
+sovereignty|n|chủ quyền|national sovereignty|The treaty raises questions of national sovereignty.
+convergence|n|sự hội tụ|regulatory convergence|Regulatory convergence can facilitate trade.
+disparity|n|sự chênh lệch|income disparity|Income disparity persists across regions.
+Accounting & audit|Kế toán và kiểm toán
+accrual|n|khoản dồn tích|accrual accounting|
+impairment|n|suy giảm giá trị|impairment loss|
+reconcile|v|đối chiếu, điều hòa|reconcile accounts|
+provision|n|khoản dự phòng|make a provision|
+materiality|n|tính trọng yếu|materiality threshold|
+Taxation|Thuế
+levy|v|đánh thuế|levy a tax|
+exemption|n|miễn trừ|tax exemption|
+deductible|adj|được khấu trừ|deductible expenses|
+withholding|n|khấu trừ tại nguồn|withholding tax|
+jurisdiction|n|phạm vi tài phán|tax jurisdiction|
+Investment|Đầu tư
+diversify|v|đa dạng hóa|diversify a portfolio|
+volatility|n|độ biến động|market volatility|
+liquidity|n|tính thanh khoản|liquidity risk|
+appreciation|n|sự tăng giá|capital appreciation|
+yield|n|lợi suất|bond yield|
+Banking|Ngân hàng
+collateral|n|tài sản bảo đảm|pledge collateral|
+solvency|n|khả năng thanh toán|assess solvency|
+default|n|vỡ nợ|loan default|
+underwrite|v|bảo lãnh phát hành|underwrite a bond issue|
+remittance|n|khoản chuyển tiền|cross-border remittance|
+Negotiation|Đàm phán
+concession|n|sự nhượng bộ|make a concession|
+impasse|n|bế tắc|reach an impasse|
+reciprocity|n|tính có đi có lại|mutual reciprocity|
+leverage|n|đòn bẩy, lợi thế|negotiating leverage|
+broker|v|làm trung gian|broker a deal|
+Manufacturing|Sản xuất
+throughput|n|sản lượng qua hệ thống|increase throughput|
+bottleneck|n|điểm nghẽn|production bottleneck|
+defective|adj|bị lỗi|defective components|
+traceability|n|khả năng truy xuất|product traceability|
+downtime|n|thời gian ngừng hoạt động|minimise downtime|
+Supply chain|Chuỗi cung ứng
+procurement|n|thu mua|strategic procurement|
+consignment|n|lô hàng ký gửi|a consignment of goods|
+replenishment|n|bổ sung hàng|inventory replenishment|
+contingency|n|tình huống dự phòng|contingency plan|
+subcontract|v|giao thầu phụ|subcontract production|
+Customs & trade|Hải quan và thương mại
+tariff|n|thuế quan|impose tariffs|
+embargo|n|lệnh cấm vận|trade embargo|
+consignee|n|người nhận hàng|designated consignee|
+incoterms|n|điều kiện thương mại quốc tế|applicable Incoterms|
+quota|n|hạn ngạch|import quota|
+Human resources|Nhân sự
+attrition|n|hao hụt nhân sự|employee attrition|
+remuneration|n|thù lao|executive remuneration|
+redundancy|n|cắt giảm vị trí|compulsory redundancy|
+grievance|n|khiếu nại|file a grievance|
+secondment|n|biệt phái|temporary secondment|
+Entrepreneurship|Khởi nghiệp
+incubate|v|ươm tạo|incubate a startup|
+scalable|adj|có khả năng mở rộng|scalable business model|
+niche|n|thị trường ngách|market niche|
+viability|n|tính khả thi|commercial viability|
+bootstrap|v|tự cấp vốn|bootstrap a business|
+Marketing|Tiếp thị
+segmentation|n|phân khúc|market segmentation|
+endorsement|n|sự chứng thực|celebrity endorsement|
+retention|n|sự giữ chân|customer retention|
+differentiate|v|tạo khác biệt|differentiate a brand|
+saturation|n|bão hòa|market saturation|
+Consumer behaviour|Hành vi tiêu dùng
+impulsive|adj|bốc đồng|impulsive buying|
+frugality|n|tính tiết kiệm|a culture of frugality|
+aspirational|adj|gắn với khát vọng|aspirational lifestyle|
+susceptible|adj|dễ bị tác động|susceptible to advertising|
+discernment|n|khả năng nhận định|consumer discernment|
+Research methods|Phương pháp nghiên cứu
+replicate|v|lặp lại để kiểm chứng|replicate findings|
+confound|v|làm nhiễu|confounding variables|
+longitudinal|adj|theo chiều thời gian|longitudinal study|
+empirical|adj|dựa trên thực nghiệm|empirical evidence|
+anecdotal|adj|dựa trên chuyện kể|anecdotal evidence|
+Statistics|Thống kê
+outlier|n|giá trị ngoại lệ|detect an outlier|
+variance|n|phương sai|estimate variance|
+inference|n|suy luận|statistical inference|
+regression|n|hồi quy|regression analysis|
+skewed|adj|lệch|skewed distribution|
+Artificial intelligence|Trí tuệ nhân tạo
+heuristic|n|phương pháp kinh nghiệm|a search heuristic|
+inference|n|suy luận của mô hình|model inference|
+interpretability|n|khả năng diễn giải|model interpretability|
+hallucination|n|thông tin mô hình bịa ra|AI hallucination|
+fine-tune|v|tinh chỉnh|fine-tune a model|
+Cybersecurity|An ninh mạng
+breach|n|vụ xâm phạm|data breach|
+encrypt|v|mã hóa|encrypt sensitive data|
+vulnerability|n|lỗ hổng|security vulnerability|
+authenticate|v|xác thực|authenticate a user|
+intrusion|n|xâm nhập|intrusion detection|
+Data privacy|Quyền riêng tư dữ liệu
+anonymise|v|ẩn danh hóa|anonymise records|
+consent|n|sự đồng ý|informed consent|
+disclosure|n|tiết lộ|unauthorised disclosure|
+surveillance|n|giám sát|mass surveillance|
+redact|v|che thông tin nhạy cảm|redact personal details|
+Energy|Năng lượng
+decarbonise|v|giảm phát thải carbon|decarbonise industry|
+intermittent|adj|gián đoạn|intermittent supply|
+efficiency|n|hiệu suất|energy efficiency|
+retrofit|v|cải tạo bổ sung|retrofit buildings|
+geothermal|adj|địa nhiệt|geothermal energy|
+Climate change|Biến đổi khí hậu
+mitigation|n|sự giảm nhẹ|climate mitigation|
+resilience|n|khả năng chống chịu|climate resilience|
+sequestration|n|sự cô lập, lưu giữ|carbon sequestration|
+inundation|n|ngập lụt|coastal inundation|
+arid|adj|khô hạn|arid regions|
+Biodiversity|Đa dạng sinh học
+endemic|adj|đặc hữu|endemic species|
+fragmentation|n|sự phân mảnh|habitat fragmentation|
+invasive|adj|xâm lấn|invasive species|
+poaching|n|săn bắt trái phép|combat poaching|
+restoration|n|phục hồi|ecosystem restoration|
+Agriculture|Nông nghiệp
+arable|adj|có thể canh tác|arable land|
+irrigation|n|tưới tiêu|drip irrigation|
+subsistence|n|sinh kế tự cung|subsistence farming|
+monoculture|n|độc canh|intensive monoculture|
+fertility|n|độ màu mỡ|soil fertility|
+Urban planning|Quy hoạch đô thị
+gentrification|n|quá trình thay đổi khu dân cư do người giàu chuyển đến|urban gentrification|
+zoning|n|phân vùng|zoning regulations|
+congestion|n|tắc nghẽn|traffic congestion|
+densification|n|tăng mật độ xây dựng|urban densification|
+walkability|n|mức thuận tiện đi bộ|improve walkability|
+Architecture|Kiến trúc
+facade|n|mặt tiền|building facade|
+vernacular|adj|bản địa|vernacular architecture|
+structural|adj|thuộc kết cấu|structural integrity|
+ornate|adj|trang trí cầu kỳ|ornate details|
+cantilever|n|kết cấu công xôn|cantilever beam|
+Transport|Giao thông
+intermodal|adj|đa phương thức|intermodal transport|
+commute|v|đi làm thường xuyên|commute by rail|
+pedestrianise|v|dành đường cho người đi bộ|pedestrianise a street|
+freight|n|hàng vận chuyển|rail freight|
+reroute|v|đổi tuyến|reroute traffic|
+Public health|Y tế công cộng
+prevalence|n|tỷ lệ hiện mắc|disease prevalence|
+incidence|n|tỷ lệ mới mắc|incidence rate|
+prophylaxis|n|dự phòng bệnh|malaria prophylaxis|
+comorbidity|n|bệnh đồng mắc|manage comorbidity|
+surveillance|n|giám sát dịch tễ|epidemiological surveillance|
+Medicine|Y học
+contraindication|n|chống chỉ định|absolute contraindication|
+remission|n|thuyên giảm|sustained remission|
+prognosis|n|tiên lượng|favourable prognosis|
+invasive|adj|xâm lấn|minimally invasive surgery|
+palliative|adj|giảm nhẹ|palliative care|
+Neuroscience|Khoa học thần kinh
+cognition|n|nhận thức|social cognition|
+plasticity|n|tính mềm dẻo|neural plasticity|
+stimulus|n|kích thích|external stimulus|
+consolidation|n|củng cố|memory consolidation|
+inhibitory|adj|ức chế|inhibitory signals|
+Interpersonal relations|Quan hệ cá nhân
+rapport|n|sự hòa hợp|build rapport|
+resentment|n|sự oán giận|harbour resentment|
+estranged|adj|xa cách|estranged relatives|
+empathy|n|sự đồng cảm|demonstrate empathy|
+reconciliation|n|hòa giải|seek reconciliation|
+Conflict resolution|Giải quyết xung đột
+mediate|v|hòa giải|mediate a dispute|
+arbitrate|v|phân xử|arbitrate a conflict|
+de-escalate|v|giảm căng thẳng|de-escalate tensions|
+rebuttal|n|lời bác bỏ|a reasoned rebuttal|
+intransigence|n|sự không nhượng bộ|political intransigence|
+Philosophy|Triết học
+epistemology|n|nhận thức luận|social epistemology|
+determinism|n|thuyết tất định|causal determinism|
+axiom|n|tiên đề|a fundamental axiom|
+paradox|n|nghịch lý|logical paradox|
+ontology|n|bản thể luận|formal ontology|
+Literature|Văn học
+allegory|n|phúng dụ|political allegory|
+juxtaposition|n|sự đặt cạnh để đối chiếu|striking juxtaposition|
+motif|n|mô-típ|recurring motif|
+subtext|n|ẩn ý|underlying subtext|
+protagonist|n|nhân vật chính|tragic protagonist|
+Film & theatre|Điện ảnh và sân khấu
+cinematography|n|nghệ thuật quay phim|innovative cinematography|
+satire|n|châm biếm|social satire|
+monologue|n|độc thoại|dramatic monologue|
+improvisation|n|ứng biến|theatrical improvisation|
+poignant|adj|gây xúc động|a poignant scene|
+History|Lịch sử
+annexation|n|sáp nhập lãnh thổ|territorial annexation|
+archival|adj|thuộc lưu trữ|archival records|
+chronology|n|trình tự thời gian|establish a chronology|
+insurrection|n|nổi dậy|armed insurrection|
+sovereignty|n|chủ quyền|national sovereignty|
+Archaeology|Khảo cổ học
+excavate|v|khai quật|excavate a site|
+artefact|n|hiện vật|ancient artefacts|
+stratigraphy|n|nghiên cứu địa tầng|archaeological stratigraphy|
+provenance|n|nguồn gốc|establish provenance|
+relic|n|di vật|historical relic|
+Linguistics|Ngôn ngữ học
+pragmatics|n|ngữ dụng học|linguistic pragmatics|
+syntax|n|cú pháp|complex syntax|
+polysemy|n|đa nghĩa|lexical polysemy|
+register|n|phong cách ngôn ngữ|formal register|
+connotation|n|hàm nghĩa|negative connotation|
+Journalism|Báo chí
+editorial|n|bài xã luận|an editorial on policy|
+sensationalism|n|giật gân|media sensationalism|
+defamation|n|phỉ báng|defamation lawsuit|
+byline|n|dòng tên tác giả|a shared byline|
+correspondent|n|phóng viên thường trú|foreign correspondent|
+Migration|Di cư
+expatriate|n|người sống ở nước ngoài|expatriate community|
+asylum|n|quyền tị nạn|seek asylum|
+diaspora|n|cộng đồng xa xứ|global diaspora|
+repatriation|n|hồi hương|voluntary repatriation|
+assimilation|n|đồng hóa|cultural assimilation|
+Personal development|Phát triển bản thân
+perseverance|n|kiên trì|show perseverance|
+introspection|n|tự suy xét|deep introspection|
+procrastination|n|trì hoãn|overcome procrastination|
+self-efficacy|n|niềm tin vào năng lực bản thân|build self-efficacy|
+adaptability|n|khả năng thích nghi|demonstrate adaptability|`;
+const topics=[];let t;for(const l of raw.split('\n')){const a=l.split('|');if(a.length===2){t={en:a[0],vi:a[1],words:[]};topics.push(t)}else t.words.push({id:topics.length+'-'+t.words.length,w:a[0],pos:a[1],vi:a[2],col:a[3],ex:a[4]})}const words=topics.flatMap(t=>t.words);
+const R=[
+{title:'1 · Multiple-choice cloze',text:'The committee was reluctant to (1) ____ a precedent. Although the evidence seemed persuasive, several members felt that the proposal would not (2) ____ close scrutiny. The chair urged them to (3) ____ a distinction between urgency and haste.',q:[['(1)',['set','put','lay','make'],'set','Set a precedent = tạo tiền lệ.'],['(2)',['endure','withstand','sustain','bear'],'withstand','Withstand scrutiny là kết hợp tự nhiên.'],['(3)',['draw','paint','trace','pull'],'draw','Draw a distinction = phân biệt.']]},
+{title:'2 · Open cloze',text:'Rarely (1) ____ a new policy generate unanimous approval. Much depends (2) ____ whether those affected are consulted. It is not so much the cost (3) ____ the uncertainty that concerns them.',q:[['(1)',null,'does','Rarely đứng đầu câu → đảo trợ động từ.'],['(2)',null,'on','Depend on.'],['(3)',null,'as','Not so much X as Y.']]},
+{title:'3 · Word formation',text:'The (1) ____ (TRANSPARENT) of the decision-making process was questioned. Critics argued that the rules were (2) ____ (CONSIST) applied, creating an (3) ____ (JUSTIFY) disparity.',q:[['(1)',null,'transparency','Danh từ của transparent.'],['(2)',null,'inconsistently','Trạng từ phủ định bổ nghĩa applied.'],['(3)',null,'unjustified','Tính từ mang nghĩa không có căn cứ.']]},
+{title:'4 · Key word transformations',text:'Complete each gap with 3–8 words, including the given word unchanged.',q:[['I only realised the scale of the problem when I read the report. (UNTIL)\nIt ____ the report that I realised the scale of the problem.',null,'was not until I read','Cấu trúc nhấn mạnh It was not until…'],['The director is unlikely to change her mind. (CHANCE)\nThere ____ her mind.',null,'is little chance of the director changing','Little chance of + noun/gerund.'],['They ignored the warning, so the system failed. (HEEDED)\nHad ____ would not have failed.',null,'they heeded the warning, the system','Đảo ngữ điều kiện loại 3.']]},
+{title:'5 · Reading multiple choice',text:'The attraction of efficiency is that it seems to offer an escape from difficult choices. A hospital can treat more patients, a university can reach more students, and a city can transport more commuters. Yet efficiency is rarely an end in itself. A hospital that reduces the time spent with each patient may improve its throughput while losing the very quality of attention on which a sound diagnosis depends. This is not an argument for waste. Rather, it is a reminder that what institutions measure is often a proxy for what they value. When the proxy becomes the target, professional judgement can quietly be displaced by compliance with a metric. The paradox is that an organisation may become better at demonstrating success while becoming worse at achieving it. The challenge, therefore, is to design measures that remain open to revision and to preserve room for exceptions that cannot readily be captured in a spreadsheet.',q:[['What is the central argument?',['Efficiency should be abandoned.','Metrics should remain subordinate to underlying goals.','Professional judgement cannot be measured at all.','Hospitals should reduce throughput.'],'Metrics should remain subordinate to underlying goals.','Tác giả không phản đối hiệu quả; phản đối việc nhầm chỉ số với mục tiêu.'],['What does “proxy” imply here?',['A legal representative','An indirect indicator','A financial penalty','A final objective'],'An indirect indicator','Proxy = chỉ dấu thay thế.'],['The tone is best described as…',['unreservedly enthusiastic','dismissive','measured and cautionary','nostalgic'],'measured and cautionary','Giọng cân bằng, cảnh báo.']]},
+{title:'6 · Gapped text',text:'A museum recently removed dates from some of its labels, inviting visitors to look before classifying what they saw. [1]\n\nThe experiment was not intended to make historical knowledge redundant. [2]\n\nIn practice, the labels were restored at the exit, allowing visitors to reconsider their impressions.\n\nA. Rather, it sought to postpone that knowledge until after an initial encounter.\nB. The change was prompted by observations that visitors often glanced at labels before looking at paintings.\nC. Admission fees had risen in several neighbouring museums.',q:[['Gap 1',['A','B','C'],'B','The change liên kết với hành động bỏ ngày tháng.'],['Gap 2',['A','B','C'],'A','Rather đối chiếu với not intended.']]},
+{title:'7 · Multiple matching',text:'A — Mara: Remote work has given me time to concentrate, but informal mentoring is harder to arrange.\nB — Dev: The office is useful only when people deliberately coordinate their attendance; otherwise commuting feels pointless.\nC — Lina: I initially welcomed flexible hours but found that the absence of a clear stopping point affected my sleep.\nD — Tomas: I was sceptical about remote work until I saw colleagues with disabilities participate more easily.',q:[['Who changed their initial opinion?',['A','B','C','D'],'D','Initially sceptical → saw benefits.'],['Who mentions loss of work-life boundaries?',['A','B','C','D'],'C','Absence of a clear stopping point.'],['Who sees a benefit that depends on coordination?',['A','B','C','D'],'B','Deliberately coordinate attendance.']]}
+];
+const L=[{title:'1 · Short extracts',text:'I had expected the exhibition to be rather didactic. What surprised me was its refusal to tell visitors what to think. Instead, it juxtaposed conflicting accounts and left us to draw our own conclusions.',q:[['What surprised the speaker?',['Its educational tone','Its openness to interpretation','Its lack of historical material'],'Its openness to interpretation','Refusal to tell visitors what to think.'],['How does the speaker sound?',['Appreciative','Indifferent','Resentful'],'Appreciative','What surprised me diễn đạt sự bất ngờ tích cực.']]},{title:'2 · Sentence completion',text:'Our study initially focused on the amount of green space in a neighbourhood. We soon realised that accessibility was a more significant factor. A park separated from residents by a busy road offered fewer benefits. We also found that shaded seating encouraged older residents to stay longer. The final recommendation was to prioritise pedestrian crossings rather than simply increase the total area of parkland.',q:[['The researchers found that ____ was more important than the amount of green space.',null,'accessibility','Từ được nói trực tiếp.'],['____ encouraged older people to stay longer.',null,'shaded seating','Cụm hai từ.'],['The team recommended prioritising ____.',null,'pedestrian crossings','Cụm hai từ cuối bài.']]},{title:'3 · Interview',text:'Interviewer: Was the initial trial a failure? Researcher: That depends on what you mean by failure. We did not obtain the expected results, but we discovered a flaw in our assumptions. Interviewer: So you would repeat it? Researcher: Not in its original form. A replication would simply reproduce the same limitations. What we need is a design that distinguishes the effect of training from the effect of prior experience.',q:[['How does the researcher view the trial?',['Entirely unsuccessful','Useful despite unexpected results','Too expensive','Methodologically flawless'],'Useful despite unexpected results','Discovered a flaw in our assumptions.'],['What is needed next?',['A larger identical trial','More funding','A design separating two influences','A longer training period'],'A design separating two influences','Distinguishes training from prior experience.']]},{title:'4 · Multiple matching',text:'Speaker A. I joined the course to gain confidence in public speaking. The tutor’s insistence on recording our presentations was uncomfortable at first, but it proved invaluable. Speaker B. I wanted a formal qualification for my career. I was disappointed by the amount of theory, which left little time for practical work. Speaker C. I was simply curious about the subject. The friendships I made turned out to be the most rewarding aspect.',q:[['A joined primarily to…',['gain confidence','obtain a credential','satisfy curiosity'],'gain confidence','Gain confidence in public speaking.'],['B joined primarily to…',['gain confidence','obtain a credential','satisfy curiosity'],'obtain a credential','Formal qualification.'],['C joined primarily to…',['gain confidence','obtain a credential','satisfy curiosity'],'satisfy curiosity','Simply curious.'],['A’s reaction to the course…',['valued an initially difficult technique','wanted more practical work','valued social connections'],'valued an initially difficult technique','Recording was uncomfortable but invaluable.'],['B’s reaction…',['valued an initially difficult technique','wanted more practical work','valued social connections'],'wanted more practical work','Theory left little practical time.'],['C’s reaction…',['valued an initially difficult technique','wanted more practical work','valued social connections'],'valued social connections','Friendships were most rewarding.']] }];
+const grammar=[['Inversion','Rarely does / Not until / Had I known','Rarely has a proposal attracted such criticism.','Đảo trợ động từ sau trạng từ phủ định ở đầu câu.'],['Cleft sentences','It was X that… / What matters is…','What matters is whether the policy works.','Nhấn mạnh thông tin trọng tâm.'],['Mixed conditionals','If + past perfect, would + infinitive','If we had invested earlier, we would be more competitive now.','Điều kiện quá khứ, kết quả hiện tại.'],['Subjunctive','insist that + base verb','They insisted that the contract be revised.','Giả định thức sau yêu cầu/đề xuất.'],['Hedging','would appear to / may well / arguably','The findings would appear to support the hypothesis.','Giảm mức độ khẳng định.'],['Participle clauses','Having + past participle','Having reviewed the evidence, the panel revised its conclusion.','Hai vế cùng chủ ngữ.'],['Concession','Much as / however + adj / notwithstanding','Much as I sympathise, I cannot endorse the proposal.','Nhượng bộ trang trọng.'],['Nominalisation','verb → noun phrase','The implementation of the policy was delayed.','Danh từ hóa giúp diễn đạt cô đọng, tránh lạm dụng.'],['Modals of deduction','must have / might have / cannot have','They must have overlooked the discrepancy.','Suy đoán về quá khứ.'],['Ellipsis and substitution','so / neither / do so','Some firms comply; others fail to do so.','Tránh lặp khi nghĩa rõ ràng.']];
+const essays=[{name:'Part 1 · Compulsory essay',min:240,max:280,task:'Summarise and evaluate the key points of both texts. Include your own ideas.',a:'Text A — Public institutions increasingly use numerical targets to demonstrate accountability. Proponents argue that measurable outcomes allow taxpayers to compare performance and identify inefficient practices. Targets can help managers allocate scarce resources and reveal discrepancies that subjective evaluations might overlook. Without clear indicators, poor performance may be excused as a matter of professional judgement. Nevertheless, advocates acknowledge that indicators must be carefully chosen and regularly reviewed. Their aim is not to replace expertise but to make decisions more transparent and to ensure that the public can evaluate whether institutions deliver on their promises.',b:'Text B — Critics of target-driven management argue that numerical indicators inevitably capture only a fraction of an institution’s purpose. When staff are rewarded for meeting targets, they may prioritise measurable activities at the expense of less visible responsibilities. A school, for instance, might improve examination results while neglecting creativity or curiosity. Similarly, a hospital may shorten waiting times without improving the quality of care. Critics therefore favour a combination of independent review, qualitative evidence and professional discretion. Accountability is essential, they maintain, but it should encourage thoughtful judgement rather than mechanical compliance.',plan:'Introduction: tension between accountability and professional discretion. Paragraph 2: strengths of measurable targets. Paragraph 3: unintended incentives and limits. Conclusion: combine quantitative and qualitative evidence.'},{name:'Part 2 · Article',min:280,max:320,task:'An international magazine asks whether lifelong learning should be a personal responsibility or an obligation shared by employers. Write an article that engages readers, evaluates both perspectives and suggests practical measures.',plan:'Engaging headline and hook; balanced evaluation; practical examples; memorable conclusion.'},{name:'Part 2 · Report',min:280,max:320,task:'Your organisation wants to improve hybrid working. Write a report for senior management evaluating communication, productivity and inclusion, and recommend two concrete changes.',plan:'Purpose; findings under headings; evidence and limitations; prioritised recommendations.'},{name:'Part 2 · Review',min:280,max:320,task:'Review a book, documentary or exhibition that challenged your assumptions. Describe its approach, evaluate its effectiveness and explain who would benefit from it.',plan:'Identify the work; evaluate specific features; discuss limitations; recommendation.'},{name:'Part 2 · Letter',min:280,max:320,task:'Write to a local council about its proposal to close a public library. Evaluate the arguments for closure, explain the consequences and propose a viable alternative.',plan:'Formal greeting; purpose; balanced assessment; feasible proposal; appropriate closing.'}];
+const speaking=[['Part 1 · Interview','How has your attitude towards learning changed over time?','What makes a working environment intellectually stimulating?','2 phút'],['Part 2 · Collaborative task','Compare a quiet study space with a collaborative learning environment. What might each offer?','With a partner, agree on which environment would best support adult learners and why.','4 phút'],['Part 3 · Long turn','To what extent should technological progress be regulated? Consider innovation, accountability and individual freedom.','Follow-up: Can regulation itself become a barrier to social progress?','2 phút lượt nói + thảo luận']];
+const menus=[['home','⌂  Tổng quan'],['vocab','▤  50 chủ đề'],['bank','✦  Kho CEFR A1–C2'],['phrases','↔  Cụm từ & thành ngữ'],['flash','▣  Flashcards'],['game','✦  Trò chơi'],['grammar','Aa  Ngữ pháp'],['reading','▧  Reading & Use'],['listening','♪  Listening'],['writing','✎  Writing'],['speaking','◉  Speaking'],['mock','◷  Thi thử mini'],['progress','▥  Tiến độ'],['resources','↗  Tài liệu']];
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));let state={cards:{},scores:[],drafts:{},goal:60};try{state={...state,...JSON.parse(localStorage.getItem('proficient-v1')||'{}')}}catch(e){}function save(){try{localStorage.setItem('proficient-v1',JSON.stringify(state))}catch(e){}}let page='home',topic=0,fi=0,flip=false,deck=[],clock=null,record=null,audioURL=null;const day=86400000;const shuffled=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};const norm=s=>String(s||'').toLowerCase().replace(/[,.!?]/g,'').replace(/[’‘]/g,"'").trim().replace(/\s+/g,' ');function say(text,rate=1){if(!('speechSynthesis'in window)){alert('Trình duyệt không hỗ trợ phát âm.');return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(text);u.lang='en-GB';u.rate=rate;let v=speechSynthesis.getVoices().find(x=>x.lang==='en-GB');if(v)u.voice=v;speechSynthesis.speak(u)}function stop(){if('speechSynthesis'in window)speechSynthesis.cancel()}function title(a,b){return `<p class="eyebrow">C2 / LEARNING LAB</p><h1>${a}</h1><p class="muted">${b}</p>`}function selectTopic(){return `<select id="topic" onchange="topic=Number(this.value);fi=0;flip=false;render()">${topics.map((x,i)=>`<option value="${i}" ${topic===i?'selected':''}>${esc(x.vi)} · ${esc(x.en)}</option>`).join('')}</select>`}function go(p){clearInterval(clock);stop();if(record&&record.state==='recording')record.stop();page=p;fi=0;flip=false;render();window.scrollTo(0,0)}function render(){ $('nav').innerHTML=menus.map(([id,n])=>`<button class="${page===id?'active':''}" onclick="go('${id}')">${n}</button>`).join('');({home,vocab,bank,phrases,flash,game,grammarPage,reading:()=>practice(R,'Reading & Use of English','reading'),listening:()=>practice(L,'Listening','listening'),writing,speakingPage,mock,progress,resources}[page==='grammar'?'grammarPage':page==='speaking'?'speakingPage':page]||home)()}
+function home(){let known=Object.keys(state.cards).filter(k=>state.cards[k].level>=2).length;let due=words.filter(w=>!state.cards[w.id]||state.cards[w.id].due<=Date.now()).length;$('view').innerHTML=`<div class="hero"><p class="eyebrow">YOUR NEXT LEVEL · CEFR C2</p><h1>Think precisely.<br>Express yourself fluently.</h1><p>Không chỉ học từ khó — luyện cách lập luận, hiểu sắc thái và sử dụng tiếng Anh linh hoạt trong học thuật, công việc và đời sống.</p><button onclick="go('vocab')">Học theo chủ đề →</button> <button onclick="go('bank')">Kho CEFR A1–C2 →</button> <button class="secondary" onclick="go('mock')">Làm bài kiểm tra mini</button></div><div class="grid">${[[words.length,'Mục từ & cụm từ'],[topics.length,'Chủ đề'],[known,'Thẻ đã ghi nhớ'],[due,'Thẻ mới / đến hạn']].map(x=>`<div class="card"><div class="stat">${x[0]}</div><small>${x[1]}</small></div>`).join('')}</div><h2>Cambridge C2 Proficiency</h2><div class="grid">${[['reading','Reading & Use of English','90 phút · 7 phần · 53 câu'],['writing','Writing','90 phút · 2 bài'],['listening','Listening','~40 phút · 4 phần · 30 câu'],['speaking','Speaking','16 phút / cặp · 3 phần']].map(x=>`<div class="card"><span class="pill">EXAM SKILL</span><h3 style="margin-top:10px">${x[1]}</h3><p class="muted">${x[2]}</p><button class="secondary" onclick="go('${x[0]}')">Luyện ngay</button></div>`).join('')}</div><div class="notice">Bộ từ theo chủ đề tự biên soạn, không gắn nhãn CEFR chính thức. Kho CEFR mở có thể tải riêng trong menu Kho CEFR A1–C2. Bài thi mẫu rút gọn; không phải ngân hàng đề thi đầy đủ. C2 là cấp độ rất cao; nếu chưa vững B2/C1, nên bổ sung nền tảng song song.</div><h2 style="margin-top:24px">Kế hoạch học 60 phút/ngày</h2><div class="card">15 phút từ vựng và flashcard · 15 phút Use of English · 15 phút đọc hoặc nghe · 15 phút viết hoặc nói. Mỗi tuần làm một đề mẫu chính thức và phân tích lỗi.</div>`}
+function vocab(){$('view').innerHTML=title('Vocabulary library','Học theo ngữ cảnh, cụm từ và sắc thái nghĩa.')+`<div class="row">${selectTopic()}<input id="search" placeholder="Tìm trong chủ đề…" oninput="wordList()"></div><div id="list" class="card"></div>`;wordList()}function wordList(){let q=norm($('search').value);$('list').innerHTML=topics[topic].words.filter(w=>norm([w.w,w.vi,w.col].join(' ')).includes(q)).map(w=>`<div class="word"><div class="row between"><strong style="font-size:20px">${esc(w.w)} <small>${w.pos}</small></strong><button class="secondary" onclick="pron('${w.id}')">♪ Nghe</button></div><p>${esc(w.vi)} · <b>${esc(w.col)}</b></p><p class="muted">${esc(w.ex)||'Chưa có câu ví dụ; hãy tự đặt câu với cụm từ trên.'}</p></div>`).join('')||'Không tìm thấy từ.'}function pron(id){let w=words.find(x=>x.id===id);say(w.w)}
+function flash(){deck=topics[topic].words.filter(w=>!state.cards[w.id]||state.cards[w.id].due<=Date.now());if(fi>=deck.length)fi=0;let w=deck[fi];$('view').innerHTML=title('Flashcards','Ôn tập ngắt quãng: khó → 10 phút; nhớ → 1, 3, 7, 14, 30 ngày.')+selectTopic()+(w?`<div class="flash" tabindex="0" role="button" onclick="flip=!flip;flash()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();flip=!flip;flash()}"><small>${fi+1}/${deck.length} · Bấm để lật</small><strong>${esc(w.w)}</strong>${flip?`<div>${esc(w.vi)}<br><b>${esc(w.col)}</b><br>${esc(w.ex)}</div>`:'<p>What does it mean?</p>'}</div><div class="row"><button class="secondary" onclick="pron('${w.id}')">♪ Phát âm</button><button ${flip?'':'disabled'} onclick="rate(false)">Chưa nhớ</button><button ${flip?'':'disabled'} onclick="rate(true)">Đã nhớ</button><button class="secondary" onclick="fi=(fi+1)%deck.length;flip=false;flash()">Bỏ qua</button></div>`:'<div class="card">Bạn đã ôn hết thẻ đến hạn trong chủ đề này. Chọn chủ đề khác hoặc quay lại khi đến lịch ôn.</div>')}
+function rate(ok){let w=deck[fi];let level=ok?Math.min(5,(state.cards[w.id]?.level||0)+1):0;state.cards[w.id]={level,due:Date.now()+(ok?[0,1,3,7,14,30][level]*day:600000)};save();flip=false;flash()}
+function game(){let set=topics[topic].words;let questions=shuffled(set).map(w=>[w.ex.replace(new RegExp('\\b'+w.w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\b','i'),'____')===w.ex?'Choose the English word: '+w.vi:w.ex.replace(new RegExp('\\b'+w.w+'\\b','i'),'____'),shuffled([w.w,...shuffled(set.filter(v=>v.id!==w.id)).slice(0,3).map(v=>v.w)]),w.w,w.vi+' · '+w.col]);$('view').innerHTML=title('Vocabulary challenge','Chọn từ đúng với ngữ cảnh. Các phương án được xáo trộn.')+selectTopic()+'<div id="gameQuiz"></div>';quiz('gameQuiz',questions,'Vocabulary')}
+function grammarPage(){$('view').innerHTML=title('Advanced grammar','10 cấu trúc giúp diễn đạt chính xác và linh hoạt.')+grammar.map(g=>`<div class="card"><h3>${g[0]}</h3><b>${g[1]}</b><p>${g[2]}</p><small>${g[3]}</small></div>`).join('')+`<button onclick="go('reading')">Luyện bài biến đổi câu →</button>`}
+function quiz(id,qs,kind){let el=$(id);el.innerHTML=`<div class="card">${qs.map((q,i)=>`<div class="word"><b>${i+1}. ${esc(q[0]).replace(/\n/g,'<br>')}</b>${q[1]?q[1].map((v,j)=>`<label class="option"><input type="radio" name="${id}-${i}" value="${esc(v)}"> ${esc(v)}</label>`).join(''):`<input type="text" autocomplete="off" aria-label="Answer ${i+1}" id="${id}-input-${i}" placeholder="Type your answer">`}<div id="${id}-feedback-${i}"></div></div>`).join('')}<div class="row" style="margin-top:16px"><button id="${id}-submit">Chấm điểm</button><div id="${id}-score" aria-live="polite"></div></div></div>`;$(id+'-submit').onclick=()=>{let correct=0;qs.forEach((q,i)=>{let val=q[1]?el.querySelector(`input[name="${id}-${i}"]:checked`)?.value:$(id+'-input-'+i).value;let ok=norm(val)===norm(q[2]);correct+=ok;$(id+'-feedback-'+i).innerHTML=`<div class="feedback ${ok?'good':'bad'}"><b>${ok?'✓ Chính xác':'✗ Đáp án: '+esc(q[2])}</b><br>${esc(q[3])}</div>`});$(id+'-score').textContent=`${correct}/${qs.length} · ${Math.round(correct/qs.length*100)}%`;el.querySelectorAll('input').forEach(x=>x.disabled=true);$(id+'-submit').disabled=true;state.scores.push({kind,correct,total:qs.length,date:new Date().toISOString()});save()}}
+function practice(data,name,kind){$('view').innerHTML=title(name,'Chọn dạng bài. Bài tập mẫu rút gọn, không phải đề đầy đủ.')+`<select id="part" onchange="showPart(Number(this.value))">${data.map((d,i)=>`<option value="${i}">${d.title}</option>`).join('')}</select><div id="partBody"></div>`;window.showPart=i=>{stop();let d=data[i];$('partBody').innerHTML=`<div class="card"><h2>${d.title}</h2>${kind==='listening'?`<div class="row"><button id="play">▶ Nghe chuẩn</button><button class="secondary" id="slow">Nghe chậm</button><button class="secondary" onclick="stop()">Dừng</button></div><details><summary>Xem transcript sau khi nghe</summary><div class="passage">${esc(d.text)}</div></details>`:`<div class="passage">${esc(d.text)}</div>`}</div><div id="partQuiz"></div>`;if(kind==='listening'){$('play').onclick=()=>say(d.text);$('slow').onclick=()=>say(d.text,.78)}quiz('partQuiz',d.q,name)};showPart(0)}
+function writing(){$('view').innerHTML=title('Writing studio','Luyện viết đúng thể loại, lưu bản nháp và tự đánh giá.')+`<select id="essay" onchange="essayTask(Number(this.value))">${essays.map((x,i)=>`<option value="${i}">${x.name}</option>`).join('')}</select><div id="essayBody"></div>`;window.essayTask=i=>{let e=essays[i];$('essayBody').innerHTML=`<div class="card"><h2>${e.name}</h2><p>${esc(e.task)}</p>${e.a?`<div class="passage">${esc(e.a)}\n\n${esc(e.b)}</div>`:''}<p class="pill" style="display:inline-block">${e.min}–${e.max} words</p><details><summary>Gợi ý dàn ý</summary><p>${esc(e.plan)}</p></details></div><div class="card"><div class="row between"><b>Your answer</b><span id="count"></span></div><textarea id="draft" placeholder="Write your answer here…">${esc(state.drafts[i]||'')}</textarea><p id="lengthStatus" class="muted"></p><button class="secondary" id="saveDraft">Lưu bản nháp</button><div id="saved" aria-live="polite"></div></div><div class="card"><h3>Self-assessment checklist</h3>${['Content — đã đáp ứng mọi yêu cầu đề bài','Communicative achievement — văn phong phù hợp người đọc và thể loại','Organisation — các đoạn mạch lạc, liên kết hợp lý','Language — từ vựng chính xác, cấu trúc đa dạng, kiểm soát lỗi'].map(x=>`<label class="option"><input type="checkbox"> ${x}</label>`).join('')}<small>Không tự chấm điểm C2: cần người có chuyên môn đánh giá nội dung, văn phong và ngữ pháp.</small></div>`;function count(){let text=$('draft').value;let n=text.trim()?text.trim().split(/\s+/).length:0;$('count').textContent=n+' words';$('lengthStatus').textContent=n<e.min?'Còn thiếu '+(e.min-n)+' từ so với mức tối thiểu.':n>e.max?'Vượt '+(n-e.max)+' từ.':'Đạt khoảng độ dài yêu cầu.';state.drafts[i]=text;save()}$('draft').oninput=count;$('saveDraft').onclick=()=>{count();$('saved').textContent='Đã cập nhật bản nháp trong phiên học.'};count()};essayTask(0)}
+function timer(id,seconds,done){clearInterval(clock);let end=Date.now()+seconds*1000;function tick(){let s=Math.max(0,Math.ceil((end-Date.now())/1000));if(!$(id)){clearInterval(clock);return}$(id).textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');if(!s){clearInterval(clock);done?.()}}tick();clock=setInterval(tick,300)}
+function speakingPage(){$('view').innerHTML=title('Speaking studio','Tự luyện phỏng vấn, thảo luận với bạn học và trình bày 2 phút.')+speaking.map((s,i)=>`<div class="card"><h3>${s[0]}</h3>${i===1?'<div class="picture"><div>📚<br>Quiet individual study</div><div>💬<br>Collaborative workshop</div></div>':''}<p>${s[1]}</p><p><b>Follow-up:</b> ${s[2]}</p><small>${s[3]}</small><br><button class="secondary" onclick="say(${esc(JSON.stringify(s[1]))})">♪ Nghe câu hỏi</button></div>`).join('')+`<div class="card"><h3>2-minute long turn</h3><div class="row"><div class="timer" id="sTimer">2:00</div><button onclick="timer('sTimer',120)">Bắt đầu đếm giờ</button><button class="secondary" onclick="clearInterval(clock)">Dừng</button></div><p>Gợi ý: claim → justification → counterargument → conclusion.</p><button id="rec">Ghi âm</button> <button class="secondary" id="recStop" disabled>Dừng ghi</button><p id="recStatus" aria-live="polite"></p><audio id="recorded" controls hidden></audio><small>Ghi âm cần quyền microphone và HTTPS hoặc môi trường trình duyệt hỗ trợ. Không gửi bản ghi tới máy chủ.</small></div>`;$('rec').onclick=async()=>{let stream;try{stream=await navigator.mediaDevices.getUserMedia({audio:true});if(page!=='speaking'){stream.getTracks().forEach(t=>t.stop());return}record=new MediaRecorder(stream);let chunks=[];record.ondataavailable=e=>chunks.push(e.data);record.onstop=()=>{stream.getTracks().forEach(t=>t.stop());if(audioURL)URL.revokeObjectURL(audioURL);audioURL=URL.createObjectURL(new Blob(chunks,{type:record.mimeType}));if($('recorded')){$('recorded').src=audioURL;$('recorded').hidden=false;$('rec').disabled=false;$('recStop').disabled=true;$('recStatus').textContent='Nghe lại và tự đánh giá.'}};record.start();$('rec').disabled=true;$('recStop').disabled=false;$('recStatus').textContent='Đang ghi âm…'}catch(e){stream?.getTracks().forEach(t=>t.stop());$('recStatus').textContent='Không thể ghi âm. Kiểm tra quyền microphone và trình duyệt.'}};$('recStop').onclick=()=>{if(record?.state==='recording')record.stop()}}
+function mock(){$('view').innerHTML=title('Mini mock test','20 câu Reading & Use of English · 25 phút · điểm luyện tập, không quy đổi Cambridge Scale.')+`<div class="card"><div class="row between"><div class="timer" id="mTimer">25:00</div><button id="startMock">Bắt đầu đề</button></div><p id="mockStatus"></p></div><div id="mockBody"></div>`;$('startMock').onclick=()=>{$('startMock').disabled=true;let qs=R.flatMap(d=>d.q.map(q=>[d.title+'\n'+d.text+'\n\n'+q[0],q[1],q[2],q[3]]));quiz('mockBody',qs,'Mini mock');timer('mTimer',1500,()=>{if(!$('mockBody-submit').disabled)$('mockBody-submit').click();$('mockStatus').textContent='Hết giờ.'});$('mockBody-submit').addEventListener('click',()=>clearInterval(clock))}}
+function progress(){let scores=state.scores,total=scores.reduce((s,x)=>s+x.total,0),correct=scores.reduce((s,x)=>s+x.correct,0);$('view').innerHTML=title('Your progress','Kết quả luyện tập được lưu cục bộ trên trình duyệt.')+`<div class="grid"><div class="card"><div class="stat">${scores.length}</div><small>Lượt làm bài</small></div><div class="card"><div class="stat">${total?Math.round(correct/total*100):0}%</div><small>Tỷ lệ đúng toàn bộ</small></div><div class="card"><div class="stat">${Object.keys(state.cards).length}</div><small>Thẻ đã ôn</small></div></div><div class="card"><h2>Tiến độ theo chủ đề</h2>${topics.map(t=>{let n=t.words.filter(w=>state.cards[w.id]?.level>=2).length;return `<div class="word"><div class="row between"><span>${t.vi}</span><small>${n}/${t.words.length}</small></div><div class="bar"><i style="width:${n/t.words.length*100}%"></i></div></div>`}).join('')}</div><div class="card"><h2>Lịch sử gần đây</h2>${scores.slice(-12).reverse().map(s=>`<div class="word">${esc(s.kind)} · <b>${s.correct}/${s.total}</b> · <small>${new Date(s.date).toLocaleDateString('vi-VN')}</small></div>`).join('')||'Chưa có kết quả.'}</div><div class="row"><button onclick="exportData()">Sao lưu tiến độ</button><label>Khôi phục: <input type="file" accept="application/json" onchange="importData(this)"></label></div>`}
+function exportData(){let a=document.createElement('a');let u=URL.createObjectURL(new Blob([JSON.stringify(state)],{type:'application/json'}));a.href=u;a.download='proficient-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}async function importData(el){try{let s=JSON.parse(await el.files[0].text());if(!s.cards||typeof s.cards!=='object'||!Array.isArray(s.scores)||!s.drafts||typeof s.drafts!=='object'||!s.scores.every(x=>typeof x.kind==='string'&&Number.isFinite(x.total)&&Number.isFinite(x.correct)&&x.total>0&&x.correct>=0&&x.correct<=x.total))throw Error();state={...state,cards:s.cards,scores:s.scores,drafts:s.drafts};save();progress()}catch(e){alert('Tệp sao lưu không hợp lệ.')}}
+function resources(){$('view').innerHTML=title('Official resources','Nguồn miễn phí để luyện thêm bài đúng cấu trúc và độ dài thật.')+`<div class="card"><h3>Cambridge English · Exam format</h3><p>Cấu trúc, thời lượng, số câu và kỹ năng từng phần.</p><a target="_blank" rel="noopener" href="https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/format/">Mở cấu trúc đề chính thức ↗</a></div><div class="card"><h3>Cambridge English · Preparation</h3><p>Đề mẫu digital/paper, tài liệu luyện tập và video Speaking.</p><a target="_blank" rel="noopener" href="https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/preparation/">Mở kho đề mẫu chính thức ↗</a></div><div class="card"><h3>Cambridge Dictionary</h3><p>Tra nghĩa, IPA, phát âm và ví dụ.</p><a target="_blank" rel="noopener" href="https://dictionary.cambridge.org/">Mở từ điển ↗</a></div><div class="notice">Các liên kết cần Internet. Bài nghe nội bộ dùng giọng tổng hợp của trình duyệt, không thay thế bản thu âm chính thức. Không có danh sách từ vựng C2 cố định chính thức.</div>`}
+const sourcesCEFR=[['CEFR-J Wordlist v1.5','https://raw.githubusercontent.com/openlanguageprofiles/olp-en-cefrj/master/cefrj-vocabulary-profile-1.5.csv'],['Octanove Vocabulary Profile C1/C2 v1.0','https://raw.githubusercontent.com/openlanguageprofiles/olp-en-cefrj/master/octanove-vocabulary-profile-c1c2-1.0.csv']];
+let bankRows=[];try{bankRows=JSON.parse(localStorage.getItem('c2mastery-bank-v1')||'[]');if(!Array.isArray(bankRows))bankRows=[]}catch(e){bankRows=[]}let bankLevel='C2',bankQuery='',bankPg=0,bankStatus='all',bankMode='list',bankCurrent=null,bankFlip=false,bankMsg='',bankBusy=false;
+function csvRows(txt){let out=[],row=[],cell='',quoted=false;txt=txt.replace(/^\uFEFF/,'');for(let i=0;i<txt.length;i++){let c=txt[i];if(c==='"'){if(quoted&&txt[i+1]==='"'){cell+='"';i++}else quoted=!quoted}else if(c===','&&!quoted){row.push(cell);cell=''}else if((c==='\n'||c==='\r')&&!quoted){if(c==='\r'&&txt[i+1]==='\n')i++;row.push(cell);out.push(row);row=[];cell=''}else cell+=c}if(cell||row.length){row.push(cell);out.push(row)}return out}
+function parseBank(txt,source){let a=csvRows(txt),head=a.shift().map(x=>x.trim().toLowerCase());let wi=head.indexOf('headword');if(wi<0)wi=head.indexOf('word');let pi=head.indexOf('pos'),li=head.indexOf('cefr');if(li<0)li=head.indexOf('level');if(wi<0||li<0)throw Error('CSV cần cột headword hoặc word và CEFR hoặc level.');let vi=head.indexOf('vi'),ex=head.indexOf('example'),co=head.indexOf('collocation'),nt=head.indexOf('notes');return a.filter(r=>r[wi]?.trim()&&/^[ABC][12]$/.test(r[li]?.trim().toUpperCase())).map(r=>({w:r[wi].trim(),pos:r[pi]||'',level:r[li].trim().toUpperCase(),vi:r[vi]||'',ex:r[ex]||'',col:r[co]||'',note:r[nt]||'',source}))}
+function bankKey(w){return 'bank:'+JSON.stringify([w.w.toLowerCase(),w.pos,w.level,w.note])}function mergeBank(rows){let m=new Map(bankRows.map(w=>[bankKey(w),w]));for(let w of rows){let k=bankKey(w);let old=m.get(k);m.set(k,old?{...w,vi:w.vi||old.vi,ex:w.ex||old.ex,col:w.col||old.col}:w)}bankRows=[...m.values()];try{localStorage.setItem('c2mastery-bank-v1',JSON.stringify(bankRows));return true}catch(e){return false}}
+async function fetchBank(){if(bankBusy)return;bankBusy=true;bankMsg='Đang lấy dữ liệu từ hai nguồn…';bank();let messages=[];await Promise.all(sourcesCEFR.map(async ([name,url])=>{try{let r=await fetch(url);if(!r.ok)throw Error('HTTP '+r.status);let rows=parseBank(await r.text(),name);if(!rows.length)throw Error('Không có dữ liệu');let saved=mergeBank(rows);messages.push(name+': '+rows.length+' dòng đã đọc'+(saved?'':'; chỉ lưu phiên này'))}catch(e){messages.push(name+': không tải được. Hãy tải CSV từ nguồn và nhập thủ công.')}}));bankBusy=false;bankMsg=messages.join(' • ');if(page==='bank')bank()}
+async function importBank(el){try{let f=el.files[0];if(!f)return;let source=f.name.includes('octanove')?'Octanove Vocabulary Profile C1/C2 v1.0':f.name.includes('cefrj')?'CEFR-J Wordlist v1.5':'CSV cá nhân';let rows=parseBank(await f.text(),source);let saved=mergeBank(rows);bankMsg='Đã đọc '+rows.length+' dòng; kho hiện có '+bankRows.length+' mục khác nhau.'+(saved?'':' Chỉ lưu phiên này do giới hạn bộ nhớ.');bankPg=0;bank()}catch(e){bankMsg='Không nhập được: '+e.message;bank()}}
+function bankFilter(){let q=norm(bankQuery);return bankRows.filter(w=>(bankLevel==='all'||w.level===bankLevel)&&norm([w.w,w.vi,w.pos,w.note].join(' ')).includes(q)&&(bankStatus==='all'||(bankStatus==='due'?(!state.cards[bankKey(w)]||state.cards[bankKey(w)].due<=Date.now()):(state.cards[bankKey(w)]?.level>=2))))}
+function dict(w){return 'https://dictionary.cambridge.org/dictionary/english/'+encodeURIComponent(w.replace(/ /g,'-'))}function bank(){let count=bankRows.length;$('view').innerHTML=title('CEFR vocabulary library','Tải kho từ A1–C2 theo bộ dữ liệu mở. Đây không phải danh sách từ chính thức của Cambridge.')+`<div class="card"><div class="row between"><div><div class="stat">${count.toLocaleString('vi-VN')}</div><small>Mục đã nhập · tính theo từ, từ loại, cấp độ, ghi chú</small></div><button ${bankBusy?'disabled':''} onclick="fetchBank()">${bankBusy?'Đang tải…':'Tải kho từ miễn phí A1–C2'}</button></div><div class="grid">${['A1','A2','B1','B2','C1','C2'].map(l=>`<div class="card"><b>${l}</b><div class="stat">${bankRows.filter(w=>w.level===l).length}</div></div>`).join('')}</div><p>${esc(bankMsg)}</p><details><summary>Nguồn và cách nhập dự phòng</summary><p>CEFR-J Wordlist v1.5, Yukio Tono, Tokyo University of Foreign Studies; sử dụng với ghi nguồn. Octanove Vocabulary Profile C1/C2 v1.0, Octanove Labs, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Dữ liệu được chuyển thành cấu trúc nội bộ, loại bỏ dòng trùng khóa.</p><p><a href="https://github.com/openlanguageprofiles/olp-en-cefrj" target="_blank" rel="noopener">Kho nguồn và giấy phép</a></p>${sourcesCEFR.map(s=>`<p><a href="${s[1]}" target="_blank" rel="noopener">${s[0]} · mở CSV gốc ↗</a></p>`).join('')}<p>Nếu tải tự động lỗi: mở CSV gốc, lưu thành file CSV, rồi nhập bên dưới. Có thể thêm CSV cá nhân với cột word,pos,level,vi,collocation,example.</p></details><label>Nhập CSV: <input type="file" accept=".csv,text/csv" onchange="importBank(this)"></label><p class="muted">Nguồn gốc chỉ có từ, từ loại, cấp độ và một số ghi chú; không có bản dịch Việt. Bạn có thể thêm nghĩa của mình hoặc tra từ điển. Nguồn tải cần Internet; sau khi nhập có thể dùng offline nếu bộ nhớ trình duyệt cho phép.</p></div><div class="card"><div class="row"><select id="bl" onchange="bankLevel=this.value;bankPg=0;bankCurrent=null;bankContent()">${['all','A1','A2','B1','B2','C1','C2'].map(l=>`<option ${l===bankLevel?'selected':''} value="${l}">${l==='all'?'Tất cả cấp độ':l}</option>`).join('')}</select><select onchange="bankStatus=this.value;bankPg=0;bankCurrent=null;bankContent()">${[['all','Tất cả trạng thái'],['due','Mới / đến hạn'],['known','Đã ghi nhớ']].map(([k,v])=>`<option value="${k}" ${bankStatus===k?'selected':''}>${v}</option>`).join('')}</select><input id="bq" placeholder="Tìm từ Anh / Việt" value="${esc(bankQuery)}" oninput="bankQuery=this.value;bankPg=0;bankCurrent=null;bankContent()"></div><div class="row" style="margin-top:12px"><button onclick="bankMode='list';bankContent()">Danh sách</button><button onclick="bankMode='flash';bankCurrent=null;bankContent()">Flashcard</button><button onclick="bankMode='dictation';bankCurrent=null;bankContent()">Nghe chính tả</button></div></div><div id="bankContent"></div>`;bankContent()}
+function bankContent(){let a=bankFilter(),el=$('bankContent');if(!el)return;if(!a.length){el.innerHTML='<div class="card">Không có mục phù hợp. Hãy tải kho từ hoặc đổi bộ lọc.</div>';return}if(bankMode==='list'){let max=Math.max(0,Math.ceil(a.length/30)-1);bankPg=Math.min(bankPg,max);el.innerHTML=`<div class="card"><div class="row between"><b>${a.length} mục phù hợp</b><span>Trang ${bankPg+1}/${max+1}</span></div>${a.slice(bankPg*30,bankPg*30+30).map(w=>{let i=bankRows.indexOf(w);return `<div class="word"><div class="row between"><strong>${esc(w.w)} <span class="pill">${esc(w.level)}</span> <small>${esc(w.pos)}</small></strong><button class="secondary" onclick="say(bankRows[${i}].w)">♪ Nghe</button></div><p>${esc(w.vi||w.note||'Chưa có nghĩa Việt')}</p><p>${esc(w.col)} ${esc(w.ex)}</p><a href="${dict(w.w)}" target="_blank" rel="noopener">Tra từ điển ↗</a> · <button class="secondary" onclick="editBank(${i})">Thêm / sửa nghĩa</button></div>`}).join('')}<div class="row between"><button ${bankPg===0?'disabled':''} onclick="bankPg--;bankContent()">Trước</button><button ${bankPg===max?'disabled':''} onclick="bankPg++;bankContent()">Tiếp</button></div></div>`;return}if(!bankCurrent||!a.includes(bankCurrent)){bankCurrent=a[Math.floor(Math.random()*a.length)];bankFlip=false}let w=bankCurrent,i=bankRows.indexOf(w);if(bankMode==='flash'){el.innerHTML=`<div class="flash" tabindex="0" onclick="bankFlip=!bankFlip;bankContent()"><small>${esc(w.level)} · ${esc(w.pos)} · ${a.length} mục</small><strong>${esc(w.w)}</strong>${bankFlip?`<p>${esc(w.vi||w.note||'Tự tra từ điển và thêm nghĩa Việt.')}</p><p>${esc(w.col)} ${esc(w.ex)}</p>`:'<p>Nhấn để lật thẻ</p>'}</div><div class="row"><button onclick="say(bankRows[${i}].w)">♪ Nghe</button><a href="${dict(w.w)}" target="_blank" rel="noopener">Tra nghĩa ↗</a><button class="secondary" onclick="editBank(${i})">Thêm nghĩa</button><button ${bankFlip?'':'disabled'} onclick="rateBank(false)">Chưa nhớ</button><button ${bankFlip?'':'disabled'} onclick="rateBank(true)">Đã nhớ</button><button class="secondary" onclick="bankCurrent=null;bankContent()">Bỏ qua</button></div>`}else{el.innerHTML=`<div class="card"><h2>Nghe và nhập từ</h2><p>${esc(w.level)} · ${esc(w.pos)}</p><button onclick="say(bankRows[${i}].w,.85)">♪ Nghe từ</button><input id="spell" type="text" placeholder="Nhập từ nghe được" autocomplete="off"><button onclick="checkSpell()">Kiểm tra</button><p id="spellResult"></p><button class="secondary" onclick="bankCurrent=null;bankContent()">Từ tiếp theo</button></div>`}}
+function editBank(i){let w=bankRows[i];let v=prompt('Nghĩa tiếng Việt của '+w.w,w.vi);if(v===null)return;w.vi=v.trim();try{localStorage.setItem('c2mastery-bank-v1',JSON.stringify(bankRows))}catch(e){alert('Không thể lưu lâu dài.')}bankContent()}
+function rateBank(ok){let k=bankKey(bankCurrent),level=ok?Math.min(5,(state.cards[k]?.level||0)+1):0;state.cards[k]={level,due:Date.now()+(ok?[0,1,3,7,14,30][level]*day:600000)};save();bankCurrent=null;bankContent()}
+function checkSpell(){let ok=norm($('spell').value)===norm(bankCurrent.w);$('spellResult').textContent=(ok?'Chính xác! ':'Đáp án: ')+bankCurrent.w;state.scores.push({kind:'CEFR dictation',correct:+ok,total:1,date:Date.now()});save()}
+const phraseText=`idiom|a blessing in disguise|điều tưởng xấu hóa ra lại tốt
+idiom|a double-edged sword|con dao hai lưỡi
+idiom|a drop in the ocean|muối bỏ biển
+idiom|a far cry from|khác xa
+idiom|a foregone conclusion|kết quả đã biết trước
+idiom|a thorn in one's side|điều gây phiền toái dai dẳng
+idiom|at one's wit's end|hết cách xoay xở
+idiom|beat around the bush|nói vòng vo
+idiom|bite the bullet|can đảm đối diện khó khăn
+idiom|burn bridges|phá hỏng đường lui
+idiom|call the shots|nắm quyền quyết định
+idiom|come to grips with|hiểu và xử lý vấn đề khó
+idiom|cut corners|làm tắt, bỏ qua tiêu chuẩn
+idiom|draw the line|đặt giới hạn
+idiom|go against the grain|trái với khuynh hướng tự nhiên
+idiom|in the same boat|cùng cảnh ngộ
+idiom|leave no stone unturned|tìm mọi cách có thể
+idiom|on the fence|chưa quyết định đứng về bên nào
+idiom|read between the lines|hiểu hàm ý
+idiom|the tip of the iceberg|phần nhỏ lộ ra của vấn đề lớn
+phrasal verb|account for|giải thích, chiếm tỷ lệ
+phrasal verb|bear out|xác nhận, chứng thực
+phrasal verb|boil down to|quy về bản chất là
+phrasal verb|bring about|gây ra
+phrasal verb|brush up on|ôn lại kỹ năng
+phrasal verb|come up against|gặp phải khó khăn
+phrasal verb|dispense with|loại bỏ thứ không cần thiết
+phrasal verb|draw on|vận dụng, tận dụng
+phrasal verb|fall back on|dựa vào khi cần
+phrasal verb|flesh out|bổ sung chi tiết
+phrasal verb|iron out|giải quyết trục trặc
+phrasal verb|live up to|đáp ứng kỳ vọng
+phrasal verb|phase out|loại bỏ dần
+phrasal verb|rule out|loại trừ
+phrasal verb|scale back|thu hẹp quy mô
+phrasal verb|set aside|để dành, gác lại
+phrasal verb|stem from|bắt nguồn từ
+phrasal verb|take issue with|phản đối một quan điểm
+phrasal verb|weed out|sàng lọc bỏ
+phrasal verb|zero in on|tập trung chính xác vào
+collocation|draw a distinction|phân biệt rõ
+collocation|pose a threat|gây ra mối đe dọa
+collocation|reach a consensus|đạt đồng thuận
+collocation|cast doubt on|làm dấy lên nghi ngờ
+collocation|exercise discretion|thực hiện quyền cân nhắc
+collocation|raise awareness|nâng cao nhận thức
+collocation|mounting evidence|bằng chứng ngày càng nhiều
+collocation|vested interest|lợi ích riêng gắn với kết quả
+collocation|mitigate the risk|giảm thiểu rủi ro
+collocation|strike a balance|tạo sự cân bằng
+collocation|meet stringent requirements|đáp ứng yêu cầu nghiêm ngặt
+collocation|foster innovation|thúc đẩy đổi mới
+collocation|address a discrepancy|xử lý chênh lệch
+collocation|conduct due diligence|thực hiện thẩm định
+collocation|incur a liability|phát sinh nghĩa vụ nợ
+collocation|breach a contract|vi phạm hợp đồng
+collocation|render obsolete|làm cho lỗi thời
+collocation|a compelling argument|lập luận thuyết phục
+collocation|profound implications|hệ quả sâu rộng
+collocation|scrupulous attention to detail|chú ý chi tiết rất kỹ
+word family|concede → concession|nhượng bộ → sự nhượng bộ
+word family|cohere → coherence → coherent|gắn kết → tính mạch lạc → mạch lạc
+word family|infer → inference → inferential|suy luận → kết luận suy ra → thuộc suy luận
+word family|comply → compliance → compliant|tuân thủ → sự tuân thủ → có tính tuân thủ
+word family|scrutinise → scrutiny|xem xét kỹ → sự xem xét kỹ
+word family|diverge → divergence → divergent|phân kỳ → sự phân kỳ → khác biệt
+word family|alleviate → alleviation|giảm nhẹ → sự giảm nhẹ
+word family|perceive → perception → perceptive|nhận thức → sự nhận thức → tinh ý
+word family|contend → contention → contentious|tranh luận → luận điểm hoặc tranh chấp → gây tranh cãi
+word family|assume → assumption → presumptive|giả định → giả định → dựa trên giả định có trước`.split('\n').map((l,i)=>{let [type,w,vi]=l.split('|');return {type,w,vi,id:'phrase-'+i}});
+let phraseType='all';function phrases(){let a=phraseText.filter(x=>phraseType==='all'||x.type===phraseType);$('view').innerHTML=title('Phrases & word families','Cụm từ tự biên soạn để mở rộng cách diễn đạt.')+`<div class="row"><select onchange="phraseType=this.value;phrases()">${['all','idiom','phrasal verb','collocation','word family'].map(k=>`<option ${k===phraseType?'selected':''}>${k}</option>`).join('')}</select><button onclick="phraseQuiz()">Luyện 10 câu</button></div><div class="card"><b>${a.length} mục</b>${a.map(w=>`<div class="word"><div class="row between"><strong>${esc(w.w)}</strong><span class="pill">${esc(w.type)}</span></div><p>${esc(w.vi)}</p></div>`).join('')}</div>`}function phraseQuiz(){let a=phraseText.filter(x=>phraseType==='all'||x.type===phraseType);let qs=shuffled(a).slice(0,10).map(w=>['Chọn nghĩa của: '+w.w,shuffled([w.vi,...shuffled(a.filter(v=>v.id!==w.id)).slice(0,3).map(v=>v.vi)]),w.vi,w.type]);$('view').innerHTML=title('Phrase challenge','Chọn nghĩa đúng.')+'<button class="secondary" onclick="phrases()">Quay lại danh sách</button><div id="pq"></div>';quiz('pq',qs,'Phrases')}
+
+render();
+</script></body></html>
